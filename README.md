@@ -2,7 +2,7 @@
 
 Daily C programming practice covering basics, conditionals, loops, arrays, strings, functions, pointers, and structs.
 
-**Progress:** 76/100 days (76%) — 124 programs
+**Progress:** 81/100 days (81%) — 129 programs
 
 ## Structure
 
